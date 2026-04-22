@@ -1,0 +1,2076 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260422210806ESDPWU</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202604222108060DCYBL</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>24 HEURES DANS MA VIE</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>LA ROUTINE ET L&apos;EXPRESSION DE L&apos;HEURE</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Paula Martínez Pérez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Proyecto final elaborado para el curso de Competencia digital docente nivel B2</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1776884879593</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-moafdnp6-ub87pg3hq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>&quot;24 heures dans ma vie&quot;</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>&quot;24 heures dans ma vie&quot;</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>&quot;24 heures dans ma vie&quot;</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>&quot;24 heures dans ma vie&quot;</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnp7-ftdw3zkuu</odePageId>
+  <odeParentPageId>page-moafdnp6-ub87pg3hq</odeParentPageId>
+  <pageName>Protección de datos personales y garantías de derechos digitales</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Protección de datos personales y garantías de derechos digitales</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnp7-ftdw3zkuu</odePageId>
+      <odeBlockId>20260420124958IVQJDT</odeBlockId>
+      <blockName>Información para alumnado sobre protección de datos personales y garantías de derechos digitales</blockName>
+      <iconName>info</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnp7-ftdw3zkuu</odePageId>
+          <odeBlockId>20260420124958IVQJDT</odeBlockId>
+          <odeIdeviceId>20260419210428802A86</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/20260419210428802A86/mceclip1.png" width="185" height="213" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: center;"><em>Paula Martínez Pérez</em></p>
+<p style="text-align: center;"><a href="https://canva.link/9qe4jcgnlcc6428" id="link_1">Enlace a infografía sobre licencias y consejos de seguridad en redes</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260419210428802A86","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/20260419210428802A86/mceclip1.png\" width=\"185\" height=\"213\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p style=\"text-align: center;\"><em>Paula Martínez Pérez</em></p>\n<p style=\"text-align: center;\"><a href=\"https://canva.link/9qe4jcgnlcc6428\" id=\"link_1\">Enlace a infografía sobre licencias y consejos de seguridad en redes</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpc-beg33che1</odePageId>
+  <odeParentPageId>page-moafdnp6-ub87pg3hq</odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Presentación y descripción del proyecto</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpc-beg33che1</odePageId>
+      <odeBlockId>20260420124958ZFLYPM</odeBlockId>
+      <blockName>Proyecto &quot;24 heures dans ma vie&quot;</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpc-beg33che1</odePageId>
+          <odeBlockId>20260420124958ZFLYPM</odeBlockId>
+          <odeIdeviceId>20260419204555980SXX</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En el siguiente enlace se muestra una presentación Canva en la que se indican las características principales del proyecto: título, materia, idioma, nivel educativo, nº de sesiones, contenido principal y justificación temática. </p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/20260419204555980SXX/mceclip0.png" width="337" height="182" style="display: block; margin-left: auto; margin-right: auto;" /></p>
+<p style="text-align: center;"><em>Paula Martínez Pérez</em></p>
+<p style="text-align: center;"><a href="https://canva.link/3zevqfdtgllh8xh" id="link_0" title="">Enlace al proyecto "24 heures dans ma vie"</a></p>
+<p style="text-align: left;"><br /></p>
+<p style="text-align: left;">A continuación se muestra una concreción curricular orientativa sobre la unidad. En el siguiente documento encontrarás las tareas asociadas a criterios de evaluación, así como los agrupamientos y herramientas necesarias. </p>
+<p style="text-align: center;"><a href="https://docs.google.com/document/d/1Br4kh3tGqFANLTjMCClt4HZjMqgwOFfZNgkKRD_L3u4/edit?usp=sharing" title="">Concreción curricular</a></p>
+<p style="text-align: left;">El agrupamiento de los alumnos se realizará de acuerdo con sus necesidades de aprendizaje, basándonos en la evaluación inicial y empleando herramientas como Google Classroom y Padlet, que permiten la interacción y colaboración entre ellos. </p>
+<p style="text-align: left;">Entre las herramientas digitales que utilizaremos en este proyecto, encontramos Canva, Padlet, Google Classroom, Plickers y diariamente trabajaremos con las nuevas pizarras digitales Smart Boards. </p>
+<p style="text-align: left;"><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260419204555980SXX","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En el siguiente enlace se muestra una presentación Canva en la que se indican las características principales del proyecto: título, materia, idioma, nivel educativo, nº de sesiones, contenido principal y justificación temática. </p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/20260419204555980SXX/mceclip0.png\" width=\"337\" height=\"182\" style=\"display: block; margin-left: auto; margin-right: auto;\" /></p>\n<p style=\"text-align: center;\"><em>Paula Martínez Pérez</em></p>\n<p style=\"text-align: center;\"><a href=\"https://canva.link/3zevqfdtgllh8xh\" id=\"link_0\" title=\"\">Enlace al proyecto \"24 heures dans ma vie\"</a></p>\n<p style=\"text-align: left;\"><br /></p>\n<p style=\"text-align: left;\">A continuación se muestra una concreción curricular orientativa sobre la unidad. En el siguiente documento encontrarás las tareas asociadas a criterios de evaluación, así como los agrupamientos y herramientas necesarias. </p>\n<p style=\"text-align: center;\"><a href=\"https://docs.google.com/document/d/1Br4kh3tGqFANLTjMCClt4HZjMqgwOFfZNgkKRD_L3u4/edit?usp=sharing\" title=\"\">Concreción curricular</a></p>\n<p style=\"text-align: left;\">El agrupamiento de los alumnos se realizará de acuerdo con sus necesidades de aprendizaje, basándonos en la evaluación inicial y empleando herramientas como Google Classroom y Padlet, que permiten la interacción y colaboración entre ellos. </p>\n<p style=\"text-align: left;\">Entre las herramientas digitales que utilizaremos en este proyecto, encontramos Canva, Padlet, Google Classroom, Plickers y diariamente trabajaremos con las nuevas pizarras digitales Smart Boards. </p>\n<p style=\"text-align: left;\"><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpd-6juplbhgt</odePageId>
+  <odeParentPageId>page-moafdnp6-ub87pg3hq</odeParentPageId>
+  <pageName>Producto final</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Producto final</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpd-6juplbhgt</odePageId>
+      <odeBlockId>20260420124958FTZWEK</odeBlockId>
+      <blockName>Producto final: Cómic elaborado con Canva</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpd-6juplbhgt</odePageId>
+          <odeBlockId>20260420124958FTZWEK</odeBlockId>
+          <odeIdeviceId>202604192109565873WB</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La unidad didáctica que propongo está destinada a alumnos de 1º de ESO de la materia de Francés segundo idioma. En la secuencia didáctica trabajaremos el tema de la rutina. Los contenidos generales que trabajaremos serán el léxico de la rutina diaria, expresiones de tiempo, la hora, verbos de hábitos diarios, etc.</p>
+<p>El producto final consistirá en la elaboración de un cómic en la que incluyan los contenidos que han aprendido durante la unidad didáctica. Para la elaboración de este cómic he seleccionado la herramienta digital Canva, ya que considero que es sencilla de utilizar.</p>
+<p>Considero que esta aplicación fomenta la creatividad. Además, ya existen plantillas de cómics que pueden usar como modelo para después ir modificándolas.</p>
+<p>El hecho de usar esta herramienta digital aumentará su autonomía, aumentará la motivación del alumnado y disfrutarán por tanto aprendiendo. Se trata de una herramienta visual e intuitiva, importante para alumnos de 12-13 años de 1º de ESO que aún no tienen grandes conocimientos en el uso de herramientas digitales.</p>
+<p>Existe otra herramienta digital, Pixton, también útil para hacer cómics. Sin embargo, solo te permite elaborar 3 viñetas gratuitas. El resto de funciones son premium, por lo que descartaría usar esta plataforma, por ejemplo, ya que es más interesante que elaboren más viñetas y plasmen más contenido.</p>
+<p>En nuestro centro educativo tenemos la posibilidad de usar los carros de portátiles, por lo que los reservaremos para varias sesiones y realizarán el producto final, los cómics, en sesiones de clase. Si no les da tiempo a terminar, lo finalizarían en casa. Previamente, habrá que explicarles el uso de la plataforma Canva en clase o subir tutoriales a classroom explicando su uso.</p>
+<p class="exe-figure position-center" style="width: 219px; text-align: center;"><img src="{{context_path}}/content/resources/202604192109565873WB/107.jpg" width="219" height="230" alt="" /><a href="https://www.freepik.es/app"><span class="author" title="">Freepik</span></a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604192109565873WB","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La unidad didáctica que propongo está destinada a alumnos de 1º de ESO de la materia de Francés segundo idioma. En la secuencia didáctica trabajaremos el tema de la rutina. Los contenidos generales que trabajaremos serán el léxico de la rutina diaria, expresiones de tiempo, la hora, verbos de hábitos diarios, etc.</p>\n<p>El producto final consistirá en la elaboración de un cómic en la que incluyan los contenidos que han aprendido durante la unidad didáctica. Para la elaboración de este cómic he seleccionado la herramienta digital Canva, ya que considero que es sencilla de utilizar.</p>\n<p>Considero que esta aplicación fomenta la creatividad. Además, ya existen plantillas de cómics que pueden usar como modelo para después ir modificándolas.</p>\n<p>El hecho de usar esta herramienta digital aumentará su autonomía, aumentará la motivación del alumnado y disfrutarán por tanto aprendiendo. Se trata de una herramienta visual e intuitiva, importante para alumnos de 12-13 años de 1º de ESO que aún no tienen grandes conocimientos en el uso de herramientas digitales.</p>\n<p>Existe otra herramienta digital, Pixton, también útil para hacer cómics. Sin embargo, solo te permite elaborar 3 viñetas gratuitas. El resto de funciones son premium, por lo que descartaría usar esta plataforma, por ejemplo, ya que es más interesante que elaboren más viñetas y plasmen más contenido.</p>\n<p>En nuestro centro educativo tenemos la posibilidad de usar los carros de portátiles, por lo que los reservaremos para varias sesiones y realizarán el producto final, los cómics, en sesiones de clase. Si no les da tiempo a terminar, lo finalizarían en casa. Previamente, habrá que explicarles el uso de la plataforma Canva en clase o subir tutoriales a classroom explicando su uso.</p>\n<p class=\"exe-figure position-center\" style=\"width: 219px; text-align: center;\"><img src=\"{{context_path}}/content/resources/202604192109565873WB/107.jpg\" width=\"219\" height=\"230\" alt=\"\" /><a href=\"https://www.freepik.es/app\"><span class=\"author\" title=\"\">Freepik</span></a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpe-sr2kcpp9a</odePageId>
+  <odeParentPageId>page-moafdnp6-ub87pg3hq</odeParentPageId>
+  <pageName>Mapa mental organización espacial y temporal</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Mapa mental organización espacial y temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Mapa mental organización espacial y temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Mapa mental organización espacial y temporal</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpe-sr2kcpp9a</odePageId>
+      <odeBlockId>20260420124958BYIAPO</odeBlockId>
+      <blockName>Agrupamientos, organización temporal y herramientas</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpe-sr2kcpp9a</odePageId>
+          <odeBlockId>20260420124958BYIAPO</odeBlockId>
+          <odeIdeviceId>20260419213456088GB0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>En esta sección se muestra un mapa mental elaborado con Canva en el que se incluyen las tareas a realizar en cada una de las sesiones, la organización temporal, los agrupamientos, las herramientas, los espacios y los recursos técnicos.&nbsp;</p>
+<p><a href="https://canva.link/nbzx2jqx2ws31ha" id="link_4">Enlace a mapa mental sobre línea temporal</a></p>
+<p><br></p>
+<p><img src="{{context_path}}/content/resources/20260419213456088GB0/mceclip3.png"></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260419213456088GB0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En esta sección se muestra un mapa mental elaborado con Canva en el que se incluyen las tareas a realizar en cada una de las sesiones, la organización temporal, los agrupamientos, las herramientas, los espacios y los recursos técnicos. </p>\n<p><a href=\"https://canva.link/nbzx2jqx2ws31ha\" id=\"link_4\">Enlace a mapa mental sobre línea temporal</a></p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/20260419213456088GB0/mceclip3.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpf-je59qg9fy</odePageId>
+  <odeParentPageId>page-moafdnp6-ub87pg3hq</odeParentPageId>
+  <pageName>Herramientas organización y gestión de la información</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Herramientas organización y gestión de la información</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenido</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Herramientas organización y gestión de la información</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpf-je59qg9fy</odePageId>
+      <odeBlockId>20260420124958QTEMYF</odeBlockId>
+      <blockName>Herramientas para organización y gestión de la información</blockName>
+      <iconName>observe</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpf-je59qg9fy</odePageId>
+          <odeBlockId>20260420124958QTEMYF</odeBlockId>
+          <odeIdeviceId>20260419212145910TII</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Existen muchas herramientas que nos facilitan la tarea de organizar y gestionar la información del aula y de nuestro día a día. Existen múltiples agregadores RSS, marcadores sociales, calendarios, recordatorios de tareas, aplicaciones para guardar notas, sitios de almacenamiento en la nube, organizadores...</p>
+<figure class="exe-figure position-center" style="width: 206px; text-align: center;"><img src="{{context_path}}/content/resources/20260419212145910TII/colorful-website-hosting-concept.jpg" width="206" height="300" alt="" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app" title=""><span class="author">Freepik</span>.</a></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260419212145910TII","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Existen muchas herramientas que nos facilitan la tarea de organizar y gestionar la información del aula y de nuestro día a día. Existen múltiples agregadores RSS, marcadores sociales, calendarios, recordatorios de tareas, aplicaciones para guardar notas, sitios de almacenamiento en la nube, organizadores...</p>\n<figure class=\"exe-figure position-center\" style=\"width: 206px; text-align: center;\"><img src=\"{{context_path}}/content/resources/20260419212145910TII/colorful-website-hosting-concept.jpg\" width=\"206\" height=\"300\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\" title=\"\"><span class=\"author\">Freepik</span>.</a></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpg-uiy05lyx4</odePageId>
+  <odeParentPageId>page-moafdnpf-je59qg9fy</odeParentPageId>
+  <pageName>Alumnado</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Alumnado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpg-uiy05lyx4</odePageId>
+      <odeBlockId>block-1776691343112-1wrxuqiru</odeBlockId>
+      <blockName>Herramientas para alumnado</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpg-uiy05lyx4</odePageId>
+          <odeBlockId>block-1776691343112-1wrxuqiru</odeBlockId>
+          <odeIdeviceId>idevice-1776691343109-gl5pe4aas</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>A continuación se muestran las herramientas y tutoriales que pueden ser de utilidad para el alumnado durante la realización de la unidad didáctica: </p>
+<figure class="exe-figure position-center" style="width: 230px; text-align: center;"><img src="{{context_path}}/content/resources/top-view-laptop-mouse-with-technology-icons.jpg" width="230" height="345" alt="" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app" title=""><span class="author">Freepik</span>.</a></figcaption>
+</figure>
+<p><br /></p>
+<p><br /></p>
+<p style="text-align: center;"><a href="https://padlet.com/pmarper837/projet-24-heures-dans-ma-vie-l63hzshu1ftdqj0y" title="">Herramientas alumnado</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776691343109-gl5pe4aas","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>A continuación se muestran las herramientas y tutoriales que pueden ser de utilidad para el alumnado durante la realización de la unidad didáctica: </p>\n<figure class=\"exe-figure position-center\" style=\"width: 230px; text-align: center;\"><img src=\"{{context_path}}/content/resources/top-view-laptop-mouse-with-technology-icons.jpg\" width=\"230\" height=\"345\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\" title=\"\"><span class=\"author\">Freepik</span>.</a></figcaption>\n</figure>\n<p><br /></p>\n<p><br /></p>\n<p style=\"text-align: center;\"><a href=\"https://padlet.com/pmarper837/projet-24-heures-dans-ma-vie-l63hzshu1ftdqj0y\" title=\"\">Herramientas alumnado</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpg-dugs8iv96</odePageId>
+  <odeParentPageId>page-moafdnpf-je59qg9fy</odeParentPageId>
+  <pageName>Profesorado</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Profesorado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpg-dugs8iv96</odePageId>
+      <odeBlockId>block-1776691528811-26alhuzto</odeBlockId>
+      <blockName>Herramientas profesorado</blockName>
+      <iconName>arts</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpg-dugs8iv96</odePageId>
+          <odeBlockId>block-1776691528811-26alhuzto</odeBlockId>
+          <odeIdeviceId>idevice-1776691528810-7uuxku90n</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><a href="https://www.symbaloo.com/mix/francais-xa20" title="">Herramientas docente</a></p>
+<figure class="exe-figure position-center" style="width: 334px; text-align: center;"><img src="{{context_path}}/content/resources/3021853[1].jpg" width="334" height="334" alt="" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app" title=""><span class="author">Freepik</span>.</a></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776691528810-7uuxku90n","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><a href=\"https://www.symbaloo.com/mix/francais-xa20\" title=\"\">Herramientas docente</a></p>\n<figure class=\"exe-figure position-center\" style=\"width: 334px; text-align: center;\"><img src=\"{{context_path}}/content/resources/3021853[1].jpg\" width=\"334\" height=\"334\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\" title=\"\"><span class=\"author\">Freepik</span>.</a></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnph-7w5604ggq</odePageId>
+  <odeParentPageId>page-moafdnp6-ub87pg3hq</odeParentPageId>
+  <pageName>Sesiones y actividades</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesiones y actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesiones y actividades</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpi-sc5o03204</odePageId>
+  <odeParentPageId>page-moafdnph-7w5604ggq</odeParentPageId>
+  <pageName>Sesión 1</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 1</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpi-sc5o03204</odePageId>
+      <odeBlockId>block-1776775725970-vwmfw5m40</odeBlockId>
+      <blockName>Activité 1/Activité 2</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpi-sc5o03204</odePageId>
+          <odeBlockId>block-1776775725970-vwmfw5m40</odeBlockId>
+          <odeIdeviceId>idevice-1776775725966-lopn0zhsr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>1. Regarde cette vidéo sur Youtube. Quelles sont les actions que tu as écoutées?</strong></p>
+<p style="text-align: center;"><a href="https://www.youtube.com/watch?v=xCtxry5p_UI" title="">https://www.youtube.com/watch?v=xCtxry5p_UI</a></p>
+<p style="text-align: center;"><br /></p>
+<p><strong>2. Et toi? Quelles activités tu fais?</strong></p>
+<table border="1" style="width: 100.035%; height: 142.188px;">
+<tbody>
+<tr style="height: 66.5938px;">
+<td style="width: 19.9742%; height: 66.5938px;">Je me réveille</td>
+<td style="width: 19.9742%; height: 66.5938px;">Je vais à l'école</td>
+<td style="width: 19.9742%; height: 66.5938px;">Je me brosse les dents</td>
+<td style="width: 19.9742%; height: 66.5938px;">Je m'habille</td>
+<td style="width: 19.9742%; height: 66.5938px;">Je prends le petit-déjeuner</td>
+</tr>
+<tr style="height: 37.7969px;">
+<td style="width: 19.9742%; height: 37.7969px;">Je me peigne</td>
+<td style="width: 19.9742%; height: 37.7969px;">Je prends le bus</td>
+<td style="width: 19.9742%; height: 37.7969px;">Je prends mon sac</td>
+<td style="width: 19.9742%; height: 37.7969px;">Je fais mes devoirs</td>
+<td style="width: 19.9742%; height: 37.7969px;">Je me couche</td>
+</tr>
+<tr style="height: 37.7969px;">
+<td style="width: 19.9742%; height: 37.7969px;">Je me douche</td>
+<td style="width: 19.9742%; height: 37.7969px;">Je fais du sport</td>
+<td style="width: 19.9742%; height: 37.7969px;">Je prends le dîner</td>
+<td style="width: 19.9742%; height: 37.7969px;">Je prends le goûter</td>
+<td style="width: 19.9742%; height: 37.7969px;">Je range ma chambre</td>
+</tr>
+</tbody>
+</table>
+<p><br /></p>
+<p><strong>2.1.Dans quel ordre est-ce que tu fais ces activités? Fais des phrases...</strong></p>
+<p style="text-align: center;">D’abord/Ensuite/Puis/Après</p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776775725966-lopn0zhsr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>1. Regarde cette vidéo sur Youtube. Quelles sont les actions que tu as écoutées?</strong></p>\n<p style=\"text-align: center;\"><a href=\"https://www.youtube.com/watch?v=xCtxry5p_UI\" title=\"\">https://www.youtube.com/watch?v=xCtxry5p_UI</a></p>\n<p style=\"text-align: center;\"><br /></p>\n<p><strong>2. Et toi? Quelles activités tu fais?</strong></p>\n<table border=\"1\" style=\"width: 100.035%; height: 142.188px;\">\n<tbody>\n<tr style=\"height: 66.5938px;\">\n<td style=\"width: 19.9742%; height: 66.5938px;\">Je me réveille</td>\n<td style=\"width: 19.9742%; height: 66.5938px;\">Je vais à l'école</td>\n<td style=\"width: 19.9742%; height: 66.5938px;\">Je me brosse les dents</td>\n<td style=\"width: 19.9742%; height: 66.5938px;\">Je m'habille</td>\n<td style=\"width: 19.9742%; height: 66.5938px;\">Je prends le petit-déjeuner</td>\n</tr>\n<tr style=\"height: 37.7969px;\">\n<td style=\"width: 19.9742%; height: 37.7969px;\">Je me peigne</td>\n<td style=\"width: 19.9742%; height: 37.7969px;\">Je prends le bus</td>\n<td style=\"width: 19.9742%; height: 37.7969px;\">Je prends mon sac</td>\n<td style=\"width: 19.9742%; height: 37.7969px;\">Je fais mes devoirs</td>\n<td style=\"width: 19.9742%; height: 37.7969px;\">Je me couche</td>\n</tr>\n<tr style=\"height: 37.7969px;\">\n<td style=\"width: 19.9742%; height: 37.7969px;\">Je me douche</td>\n<td style=\"width: 19.9742%; height: 37.7969px;\">Je fais du sport</td>\n<td style=\"width: 19.9742%; height: 37.7969px;\">Je prends le dîner</td>\n<td style=\"width: 19.9742%; height: 37.7969px;\">Je prends le goûter</td>\n<td style=\"width: 19.9742%; height: 37.7969px;\">Je range ma chambre</td>\n</tr>\n</tbody>\n</table>\n<p><br /></p>\n<p><strong>2.1.Dans quel ordre est-ce que tu fais ces activités? Fais des phrases...</strong></p>\n<p style=\"text-align: center;\">D’abord/Ensuite/Puis/Après</p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpj-rh1bc2yjz</odePageId>
+  <odeParentPageId>page-moafdnph-7w5604ggq</odeParentPageId>
+  <pageName>Sesión 2</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 2</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpj-rh1bc2yjz</odePageId>
+      <odeBlockId>block-1776776077302-vp3kpaovv</odeBlockId>
+      <blockName>Activité 3/Activité 4</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpj-rh1bc2yjz</odePageId>
+          <odeBlockId>block-1776776077302-vp3kpaovv</odeBlockId>
+          <odeIdeviceId>idevice-1776776077300-rwsayjx2j</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>3.  Jeu de cartes (mimes). Un élève fera des mimes  et les autres devront deviner l'action. Tu peux donner des indices.</strong><br /><strong> (Ex: “On utilise un réveil”, para la acción “Se réveiller” →despertarse )</strong><br /></p>
+<figure class="exe-figure" style="width: 138px;"><img src="{{context_path}}/content/resources/sunny-morning-breakfast-spread.jpg" width="138" height="138" alt="" style="float: left;" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app"><span class="author" title="">Freepik</span></a>.</figcaption>
+</figure>
+<figure class="exe-figure" style="width: 146px;"><img src="{{context_path}}/content/resources/45446[1].jpg" width="146" height="146" alt="" style="float: left;" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app" title=""><span class="author">Freepik</span>.</a></figcaption>
+</figure>
+<figure class="exe-figure" style="width: 199px;"><img src="{{context_path}}/content/resources/daily_routine_11[1].jpg" width="199" height="133" alt="" style="float: left;" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app" title=""><span class="author">Freepik</span>.</a></figcaption>
+</figure>
+<p><strong>4. Jeux de révision</strong></p>
+<ul>
+<li><strong title=""><a href="https://wordwall.net/resource/95808550/la-routine">Jeu 1</a></strong></li>
+<li><strong title=""><a href="https://www.languagesonline.org.uk/French/ET2/U3/Daily_Routine/681.htm">Jeu 2</a></strong></li>
+<li><strong title=""><a href="https://www.languagesonline.org.uk/Wordwall/French/Y1L/Routine/Routine1.htm">Jeu 3</a></strong></li>
+<li><strong title=""><a href="https://www.languagesonline.org.uk/Wordwall/French/Y1L/Routine/Routine2.htm">Jeu 4</a></strong></li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776776077300-rwsayjx2j","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>3.  Jeu de cartes (mimes). Un élève fera des mimes  et les autres devront deviner l'action. Tu peux donner des indices.</strong><br /><strong> (Ex: “On utilise un réveil”, para la acción “Se réveiller” →despertarse )</strong><br /></p>\n<figure class=\"exe-figure\" style=\"width: 138px;\"><img src=\"{{context_path}}/content/resources/sunny-morning-breakfast-spread.jpg\" width=\"138\" height=\"138\" alt=\"\" style=\"float: left;\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\"><span class=\"author\" title=\"\">Freepik</span></a>.</figcaption>\n</figure>\n<figure class=\"exe-figure\" style=\"width: 146px;\"><img src=\"{{context_path}}/content/resources/45446[1].jpg\" width=\"146\" height=\"146\" alt=\"\" style=\"float: left;\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\" title=\"\"><span class=\"author\">Freepik</span>.</a></figcaption>\n</figure>\n<figure class=\"exe-figure\" style=\"width: 199px;\"><img src=\"{{context_path}}/content/resources/daily_routine_11[1].jpg\" width=\"199\" height=\"133\" alt=\"\" style=\"float: left;\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\" title=\"\"><span class=\"author\">Freepik</span>.</a></figcaption>\n</figure>\n<p><strong>4. Jeux de révision</strong></p>\n<ul>\n<li><strong title=\"\"><a href=\"https://wordwall.net/resource/95808550/la-routine\">Jeu 1</a></strong></li>\n<li><strong title=\"\"><a href=\"https://www.languagesonline.org.uk/French/ET2/U3/Daily_Routine/681.htm\">Jeu 2</a></strong></li>\n<li><strong title=\"\"><a href=\"https://www.languagesonline.org.uk/Wordwall/French/Y1L/Routine/Routine1.htm\">Jeu 3</a></strong></li>\n<li><strong title=\"\"><a href=\"https://www.languagesonline.org.uk/Wordwall/French/Y1L/Routine/Routine2.htm\">Jeu 4</a></strong></li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpj-ur0x3e5uq</odePageId>
+  <odeParentPageId>page-moafdnph-7w5604ggq</odeParentPageId>
+  <pageName>Sesión 3</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 3</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 3</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sesión 3</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpj-ur0x3e5uq</odePageId>
+      <odeBlockId>block-1776776673508-luct2zi21</odeBlockId>
+      <blockName>Activité 5/Activité 6</blockName>
+      <iconName>play</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpj-ur0x3e5uq</odePageId>
+          <odeBlockId>block-1776776673508-luct2zi21</odeBlockId>
+          <odeIdeviceId>idevice-1776776673505-atjrnq0ff</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>5. Classe inversée. Regarde la vidéo chez toi et prends des notes. Dans la classe, nous réviserons le contenu de la vidéo. </strong></p>
+<p style="text-align: center;"><a href="https://www.youtube.com/watch?v=5wH0W88MiT0&t=6s" title="">Quelle heure est-il?</a></p>
+<p><br /></p>
+<p><strong>6. Élabore un horloge en papier. Après, demande l'heure à ton camarade et place les aiguilles au bon endroit. </strong></p>
+<p> </p>
+<figure class="exe-figure position-center" style="width: 268px; text-align: center;"><img src="{{context_path}}/content/resources/9465fa20-7be2-4003-9f82-d73893d412ef[1].jpg" width="268" height="268" alt="" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app" title=""><span class="author">Freepik</span>.</a></figcaption>
+</figure>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776776673505-atjrnq0ff","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>5. Classe inversée. Regarde la vidéo chez toi et prends des notes. Dans la classe, nous réviserons le contenu de la vidéo. </strong></p>\n<p style=\"text-align: center;\"><a href=\"https://www.youtube.com/watch?v=5wH0W88MiT0&t=6s\" title=\"\">Quelle heure est-il?</a></p>\n<p><br /></p>\n<p><strong>6. Élabore un horloge en papier. Après, demande l'heure à ton camarade et place les aiguilles au bon endroit. </strong></p>\n<p> </p>\n<figure class=\"exe-figure position-center\" style=\"width: 268px; text-align: center;\"><img src=\"{{context_path}}/content/resources/9465fa20-7be2-4003-9f82-d73893d412ef[1].jpg\" width=\"268\" height=\"268\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\" title=\"\"><span class=\"author\">Freepik</span>.</a></figcaption>\n</figure>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpk-15boskk23</odePageId>
+  <odeParentPageId>page-moafdnph-7w5604ggq</odeParentPageId>
+  <pageName>Sesión 4</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 4</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 4</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpk-15boskk23</odePageId>
+      <odeBlockId>block-1776776985563-24r9dgvsa</odeBlockId>
+      <blockName>Activité 7/Activité 8</blockName>
+      <iconName>listen</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpk-15boskk23</odePageId>
+          <odeBlockId>block-1776776985563-24r9dgvsa</odeBlockId>
+          <odeIdeviceId>idevice-1776776985560-57r7vsphq</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>7. Quelle heure est-il? Écoute et réponds. Écris les heures.</strong></p>
+<p style="text-align: center;"><strong><a href="https://trainfrench.com/French/Vocabulaire/Exos_vocabulaire/Heure_Date/heure_image/Audio/Heure_comprehension_orale.htm" title="">Audio</a> </strong></p>
+<p><strong>8. Les activités de la famille Simpsons. Fais des phrases en racontant ce qu’ils font et à quelle heure. </strong></p>
+<p style="text-align: center;"><strong title=""><a href="https://fleneso.blogspot.com/2013/05/les-activites-quotidiennes-de-la.html">Texte La famille Simpsons</a></strong></p>
+<figure class="exe-figure position-center" style="width: 104px;"><img src="{{context_path}}/content/resources/donut1[1].jpg" width="104" height="104" alt="" />
+<figcaption class="figcaption" title=""><span class="author">     <a href="https://www.freepik.es/app"> Freepik</a></span><a href="https://www.freepik.es/app">.</a></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776776985560-57r7vsphq","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>7. Quelle heure est-il? Écoute et réponds. Écris les heures.</strong></p>\n<p style=\"text-align: center;\"><strong><a href=\"https://trainfrench.com/French/Vocabulaire/Exos_vocabulaire/Heure_Date/heure_image/Audio/Heure_comprehension_orale.htm\" title=\"\">Audio</a> </strong></p>\n<p><strong>8. Les activités de la famille Simpsons. Fais des phrases en racontant ce qu’ils font et à quelle heure. </strong></p>\n<p style=\"text-align: center;\"><strong title=\"\"><a href=\"https://fleneso.blogspot.com/2013/05/les-activites-quotidiennes-de-la.html\">Texte La famille Simpsons</a></strong></p>\n<figure class=\"exe-figure position-center\" style=\"width: 104px;\"><img src=\"{{context_path}}/content/resources/donut1[1].jpg\" width=\"104\" height=\"104\" alt=\"\" />\n<figcaption class=\"figcaption\" title=\"\"><span class=\"author\">     <a href=\"https://www.freepik.es/app\"> Freepik</a></span><a href=\"https://www.freepik.es/app\">.</a></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpl-lwkklan4u</odePageId>
+  <odeParentPageId>page-moafdnph-7w5604ggq</odeParentPageId>
+  <pageName>Sesión 5</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 5</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 5</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sesión 5</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpl-lwkklan4u</odePageId>
+      <odeBlockId>block-1776777259020-v9rmt9iod</odeBlockId>
+      <blockName>Activité 9</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpl-lwkklan4u</odePageId>
+          <odeBlockId>block-1776777259020-v9rmt9iod</odeBlockId>
+          <odeIdeviceId>idevice-1776777259016-6gw8xfr0s</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>9. Écris un petit texte en racontant ce que tu fais le matin et partage-le sur Padlet. </strong></p>
+<figure class="exe-figure position-center" style="width: 155px;"><img src="{{context_path}}/content/resources/back-school-concept-with-pinned-sticky-notes-school-supplies-board-background-flat-lay.jpg" width="155" height="103" alt="" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app" title=""><span class="author">Freepik</span>.</a></figcaption>
+</figure>
+<figure class="exe-figure position-center" style="width: 158px;"><img src="{{context_path}}/content/resources/back-view-young-woman-stretching-unmade-bed-after-waking-up-looking-city-view-window.jpg" width="158" height="105" alt="" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app" title=""><span class="author">Freepik</span>.</a></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776777259016-6gw8xfr0s","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>9. Écris un petit texte en racontant ce que tu fais le matin et partage-le sur Padlet. </strong></p>\n<figure class=\"exe-figure position-center\" style=\"width: 155px;\"><img src=\"{{context_path}}/content/resources/back-school-concept-with-pinned-sticky-notes-school-supplies-board-background-flat-lay.jpg\" width=\"155\" height=\"103\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\" title=\"\"><span class=\"author\">Freepik</span>.</a></figcaption>\n</figure>\n<figure class=\"exe-figure position-center\" style=\"width: 158px;\"><img src=\"{{context_path}}/content/resources/back-view-young-woman-stretching-unmade-bed-after-waking-up-looking-city-view-window.jpg\" width=\"158\" height=\"105\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\" title=\"\"><span class=\"author\">Freepik</span>.</a></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpl-0et740mtt</odePageId>
+  <odeParentPageId>page-moafdnph-7w5604ggq</odeParentPageId>
+  <pageName>Sesión 6</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 6</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesión 6</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sesión 6</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpl-0et740mtt</odePageId>
+      <odeBlockId>block-1776777461143-fgmayio7v</odeBlockId>
+      <blockName>Activité 10</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpl-0et740mtt</odePageId>
+          <odeBlockId>block-1776777461143-fgmayio7v</odeBlockId>
+          <odeIdeviceId>idevice-1776777461139-4pfks73xw</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>10. Regarde le tutoriel sur l’usage de Canva et comment faire des BD</strong></p>
+<p style="text-align: center;"><strong title=""><a href="https://padlet.com/pmarper837/projet-24-heures-dans-ma-vie-l63hzshu1ftdqj0y" title="">Lien pour regarder le tutoriel</a></strong></p>
+<figure class="exe-figure position-center" style="width: 111px;"><img src="{{context_path}}/content/resources/Wavy_Edu-01_Single-02[1].jpg" width="111" height="111" alt="" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app" title=""><span class="author">Freepik</span>.</a></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776777461139-4pfks73xw","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>10. Regarde le tutoriel sur l’usage de Canva et comment faire des BD</strong></p>\n<p style=\"text-align: center;\"><strong title=\"\"><a href=\"https://padlet.com/pmarper837/projet-24-heures-dans-ma-vie-l63hzshu1ftdqj0y\" title=\"\">Lien pour regarder le tutoriel</a></strong></p>\n<figure class=\"exe-figure position-center\" style=\"width: 111px;\"><img src=\"{{context_path}}/content/resources/Wavy_Edu-01_Single-02[1].jpg\" width=\"111\" height=\"111\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\" title=\"\"><span class=\"author\">Freepik</span>.</a></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpm-ddi680tib</odePageId>
+  <odeParentPageId>page-moafdnph-7w5604ggq</odeParentPageId>
+  <pageName>Sesiones 7-8</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesiones 7-8</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Sesiones 7-8</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Sesiones 7-8</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpm-ddi680tib</odePageId>
+      <odeBlockId>block-1776777662926-0jka348w5</odeBlockId>
+      <blockName>Activité 11</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpm-ddi680tib</odePageId>
+          <odeBlockId>block-1776777662926-0jka348w5</odeBlockId>
+          <odeIdeviceId>idevice-1776777662924-tfdewsj6z</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>11. Élabore ta BD sur Canva. Les points que je vais évaluer dans ce travail sont la grammaire, le vocabulaire, l’originalité, la ponctualité, la cohésion… Alors, au travail !</strong></p>
+<figure class="exe-figure position-center" style="width: 374px; text-align: center;"><img src="{{context_path}}/content/resources/8316[1].jpg" width="374" height="374" alt="" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app" title=""><span class="author">Freepik</span>.</a></figcaption>
+</figure>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776777662924-tfdewsj6z","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>11. Élabore ta BD sur Canva. Les points que je vais évaluer dans ce travail sont la grammaire, le vocabulaire, l’originalité, la ponctualité, la cohésion… Alors, au travail !</strong></p>\n<figure class=\"exe-figure position-center\" style=\"width: 374px; text-align: center;\"><img src=\"{{context_path}}/content/resources/8316[1].jpg\" width=\"374\" height=\"374\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\" title=\"\"><span class=\"author\">Freepik</span>.</a></figcaption>\n</figure>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpn-bp27aa7nl</odePageId>
+  <odeParentPageId>page-moafdnp6-ub87pg3hq</odeParentPageId>
+  <pageName>Instrumentos de evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Instrumentos de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpn-bp27aa7nl</odePageId>
+      <odeBlockId>20260420124958YCDOIS</odeBlockId>
+      <blockName>Corubrics + Plickers</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpn-bp27aa7nl</odePageId>
+          <odeBlockId>20260420124958YCDOIS</odeBlockId>
+          <odeIdeviceId>202604192154489292QN</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <figure class="exe-figure position-center" style="width: 445px; text-align: center;"><img src="{{context_path}}/content/resources/young-team-coworkers-working-project.jpg" width="445" height="297" alt="" />
+<figcaption class="figcaption"><span class="author">freepik</span>.</figcaption>
+</figure>
+<p>Las dos herramientas que utilizaré para evaluar, serán Corubrics (con la que evaluaré el cómic elaborado con Canva) y Plickers, con el que verificaré a través de un cuestionario los conocimientos generales en Francés (gramática) adquiridos durante la unidad.  No obstante, durante toda la secuencia didáctica, también observaré cómo el alumnado participa y progresa para poder hacer mejoras/modificaciones en caso necesario. </p>
+<figure class="exe-figure position-center" style="width: 500px; text-align: center;"></figure>
+<figure class="exe-figure position-center" style="width: 306px; text-align: center;">
+<figcaption class="figcaption" title=""><a href="https://canva.link/yj24u2tki0kfkcc">Evaluación</a></figcaption>
+</figure>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604192154489292QN","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<figure class=\"exe-figure position-center\" style=\"width: 445px; text-align: center;\"><img src=\"{{context_path}}/content/resources/young-team-coworkers-working-project.jpg\" width=\"445\" height=\"297\" alt=\"\" />\n<figcaption class=\"figcaption\"><span class=\"author\">freepik</span>.</figcaption>\n</figure>\n<p>Las dos herramientas que utilizaré para evaluar, serán Corubrics (con la que evaluaré el cómic elaborado con Canva) y Plickers, con el que verificaré a través de un cuestionario los conocimientos generales en Francés (gramática) adquiridos durante la unidad.  No obstante, durante toda la secuencia didáctica, también observaré cómo el alumnado participa y progresa para poder hacer mejoras/modificaciones en caso necesario. </p>\n<figure class=\"exe-figure position-center\" style=\"width: 500px; text-align: center;\"></figure>\n<figure class=\"exe-figure position-center\" style=\"width: 306px; text-align: center;\">\n<figcaption class=\"figcaption\" title=\"\"><a href=\"https://canva.link/yj24u2tki0kfkcc\">Evaluación</a></figcaption>\n</figure>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpo-dga0yw2da</odePageId>
+  <odeParentPageId>page-moafdnpn-bp27aa7nl</odeParentPageId>
+  <pageName>Evaluación Cómic (Corubrics)</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación Cómic (Corubrics)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rúbrica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Evaluación Cómic (Corubrics)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpo-dga0yw2da</odePageId>
+      <odeBlockId>20260420124958OSRMMJ</odeBlockId>
+      <blockName>Rúbrica Corubrics</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpo-dga0yw2da</odePageId>
+          <odeBlockId>20260420124958OSRMMJ</odeBlockId>
+          <odeIdeviceId>20260419214823612HVZ</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSedqSFLrzHKFm7X8fCu_t1r9Gjk1yyiekOhD8CvIP3JkCC53A/viewform" id="link_7">Haz click aquí para evaluar tu tarea con la rúbrica</a></p>
+<figure class="exe-figure position-center" style="width: 818px; text-align: center;"><img src="{{context_path}}/content/resources/20260419214823612HVZ/3d-illustration-pen-putting-blue-ticks-paper.jpg" width="818" height="613" alt="" />
+<figcaption class="figcaption"><a href="https://www.freepik.es/app" title=""><span class="author">Freepik</span>.</a></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260419214823612HVZ","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSedqSFLrzHKFm7X8fCu_t1r9Gjk1yyiekOhD8CvIP3JkCC53A/viewform\" id=\"link_7\">Haz click aquí para evaluar tu tarea con la rúbrica</a></p>\n<figure class=\"exe-figure position-center\" style=\"width: 818px; text-align: center;\"><img src=\"{{context_path}}/content/resources/20260419214823612HVZ/3d-illustration-pen-putting-blue-ticks-paper.jpg\" width=\"818\" height=\"613\" alt=\"\" />\n<figcaption class=\"figcaption\"><a href=\"https://www.freepik.es/app\" title=\"\"><span class=\"author\">Freepik</span>.</a></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpq-6kflf9auj</odePageId>
+  <odeParentPageId>page-moafdnpn-bp27aa7nl</odeParentPageId>
+  <pageName>Evaluación gramática (Plickers)</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación gramática (Plickers)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Plickers</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Evaluación gramática (Plickers)</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpq-6kflf9auj</odePageId>
+      <odeBlockId>block-1776778400894-oy8ut09bb</odeBlockId>
+      <blockName>Plickers</blockName>
+      <iconName>gallery</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpq-6kflf9auj</odePageId>
+          <odeBlockId>block-1776778400894-oy8ut09bb</odeBlockId>
+          <odeIdeviceId>idevice-1776778400891-hbihrxnbv</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><a href="https://www.plickers.com/set/69e4b257ae73ab63d1136a13" title="">Enlace a Plickers</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776778400891-hbihrxnbv","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><a href=\"https://www.plickers.com/set/69e4b257ae73ab63d1136a13\" title=\"\">Enlace a Plickers</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-moafdnpq-4aozvtphq</odePageId>
+  <odeParentPageId>page-moafdnp6-ub87pg3hq</odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-moafdnpq-4aozvtphq</odePageId>
+      <odeBlockId>block-1776690472292-pvoek8wrg</odeBlockId>
+      <blockName>Créditos del proyecto</blockName>
+      <iconName>letters</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-moafdnpq-4aozvtphq</odePageId>
+          <odeBlockId>block-1776690472292-pvoek8wrg</odeBlockId>
+          <odeIdeviceId>idevice-1776690472291-o46k13zqa</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Título:</strong> 24 heures dans ma vie</p>
+<p><strong>Autora:</strong> Paula Martínez Pérez</p>
+<p><strong>Descripción:</strong> Este recurso educativo está dirigido al alumnado de Francés (segundo idioma) de 1º de ESO, correspondiente al nivel A1 dentro del MCER. A lo largo de esta unidad didáctica, el alumnado aprenderá a describir su rutina diaria, así como a especificar la hora y la frecuencia con la que realiza las acciones. </p>
+<p><strong>Licencia:</strong> Creative Commons BY-SA 4.0. Se autoriza el uso de este recurso de forma libre.</p>
+<p>Todas las imágenes insertadas en este proyecto han sido descargadas desde la web Freepik, quedando mencionada su autoría. Dos de las imágenes son imágenes de la propia autora de este recurso. Muchas de las actividades van acompañadas de un vídeo/audio/actividades interactivas, las cuales se enlazan externamente con el sitio web donde están publicadas.</p>
+<p><strong>Fecha de creación: </strong>Abril 2026</p>
+<p><strong>Herramienta utilizada:</strong> eXeLearning.</p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1776690472291-o46k13zqa","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Título:</strong> 24 heures dans ma vie</p>\n<p><strong>Autora:</strong> Paula Martínez Pérez</p>\n<p><strong>Descripción:</strong> Este recurso educativo está dirigido al alumnado de Francés (segundo idioma) de 1º de ESO, correspondiente al nivel A1 dentro del MCER. A lo largo de esta unidad didáctica, el alumnado aprenderá a describir su rutina diaria, así como a especificar la hora y la frecuencia con la que realiza las acciones. </p>\n<p><strong>Licencia:</strong> Creative Commons BY-SA 4.0. Se autoriza el uso de este recurso de forma libre.</p>\n<p>Todas las imágenes insertadas en este proyecto han sido descargadas desde la web Freepik, quedando mencionada su autoría. Dos de las imágenes son imágenes de la propia autora de este recurso. Muchas de las actividades van acompañadas de un vídeo/audio/actividades interactivas, las cuales se enlazan externamente con el sitio web donde están publicadas.</p>\n<p><strong>Fecha de creación: </strong>Abril 2026</p>\n<p><strong>Herramienta utilizada:</strong> eXeLearning.</p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
